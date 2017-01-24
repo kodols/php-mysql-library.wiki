@@ -7,6 +7,10 @@ The library's main object connecting query builder, logging and native PDO funct
 ### __construct($configuration)
 > `$configuration` contains the `\Kodols\MySQL\Configuration` object
 
+### getNativePdo(void)
+
+Returns native PHP PDO object.
+
 ### build($format)
 > `$format` a string identifier for query builder, possible values `insert`, `replace`, `ignore`, `select`, `update` or `delete`.
 
