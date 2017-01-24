@@ -14,7 +14,9 @@ alias for `table` method
 > `$name` table name. This variable can contain `.` separator, this will be correctly formatted.
 
 ### set($column, $value)
+> `$column` column name. This variable can contain `.` separator, this will be correctly formatted.
+>
 > `$value` string value treated as user input
-> `$value` string value treated as user input
+
 ### value($value)
 > `$value` string value treated as user input
