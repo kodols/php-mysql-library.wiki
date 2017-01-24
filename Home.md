@@ -10,3 +10,12 @@ Check our [demo folder](https://github.com/kodols/PHP-MySQL-Library/tree/master/
 * [\Kodols\MySQL\Builder\Insert](https://github.com/kodols/PHP-MySQL-Library/wiki/Builder%5CInsert)
 * [\Kodols\MySQL\Builder\Update](https://github.com/kodols/PHP-MySQL-Library/wiki/Builder%5CUpdate)
 * [\Kodols\MySQL\Builder\Delete](https://github.com/kodols/PHP-MySQL-Library/wiki/Builder%5CDelete)
+
+### Object relations
+* `\Kodols\MySQL\Builder\Select` extends `\Kodols\MySQL\Builder`
+* `\Kodols\MySQL\Builder\Insert` extends `\Kodols\MySQL\Builder`
+* `\Kodols\MySQL\Builder\Update` extends `\Kodols\MySQL\Builder`
+* `\Kodols\MySQL\Builder\Delete` extends `\Kodols\MySQL\Builder` 
+* `\Kodols\MySQL\Builder\Ignore` extends `\Kodols\MySQL\Builder\Insert`
+* `\Kodols\MySQL\Builder\Replace` extends `\Kodols\MySQL\Builder\Insert`
+* `\Kodols\MySQL\Server` using traits `\Kodols\MySQL\Native` and `\Kodols\MySQL\Helpers`
