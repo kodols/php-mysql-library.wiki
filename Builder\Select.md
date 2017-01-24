@@ -22,6 +22,9 @@ Usage case `SELECT count(0) as cnt FROM table` where `count(0)` would be `$name`
 >
 > `$alias` an optional string to set columns alias
 
+### column_reset(void)
+Clears any input in column or raw_column
+
 ### subquery($query, $alias)
 > `$query` this variable can have 2 options, either you provide a raw SQL query that will not be tempered with in any way, or you can provide a SELECT query builder instance that has not been executed, see [Builder Example](https://github.com/kodols/PHP-MySQL-Library/blob/master/demo/usage-query-builder.php) demo file.
 >
