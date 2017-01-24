@@ -7,3 +7,4 @@ Check our [demo folder](https://github.com/kodols/PHP-MySQL-Library/tree/master/
 * [\Kodols\MySQL\Server](https://github.com/kodols/PHP-MySQL-Library/wiki/Server)
 * [\Kodols\MySQL\Helpers](https://github.com/kodols/PHP-MySQL-Library/wiki/Helpers)
 * [\Kodols\MySQL\Builder\Select](https://github.com/kodols/PHP-MySQL-Library/wiki/Builder%5CSelect)
+* [\Kodols\MySQL\Builder\Update)[https://github.com/kodols/PHP-MySQL-Library/wiki/Builder%5CUpdate]
