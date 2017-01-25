@@ -11,6 +11,7 @@ Check our [demo folder](https://github.com/kodols/PHP-MySQL-Library/tree/master/
 * [\Kodols\MySQL\Builder\Insert](https://github.com/kodols/PHP-MySQL-Library/wiki/Builder%5CInsert)
 * [\Kodols\MySQL\Builder\Update](https://github.com/kodols/PHP-MySQL-Library/wiki/Builder%5CUpdate)
 * [\Kodols\MySQL\Builder\Delete](https://github.com/kodols/PHP-MySQL-Library/wiki/Builder%5CDelete)
+* [\Kodols\MySQL\Builder\Report](https://github.com/kodols/php-mysql-library/wiki/Report)
 
 ### Object relations
 * `\Kodols\MySQL\Builder\Select` extends `\Kodols\MySQL\Builder`
