@@ -5,6 +5,7 @@ Check our [demo folder](https://github.com/kodols/PHP-MySQL-Library/tree/master/
 ### Object reference
 * [\Kodols\MySQL\Library](https://github.com/kodols/PHP-MySQL-Library/wiki/Library)
 * [\Kodols\MySQL\Server](https://github.com/kodols/PHP-MySQL-Library/wiki/Server)
+* [\Kodols\MySQL\Configuration](https://github.com/kodols/php-mysql-library/wiki/Configuration)
 * [\Kodols\MySQL\Helpers](https://github.com/kodols/PHP-MySQL-Library/wiki/Helpers)
 * [\Kodols\MySQL\Builder\Select](https://github.com/kodols/PHP-MySQL-Library/wiki/Builder%5CSelect)
 * [\Kodols\MySQL\Builder\Insert](https://github.com/kodols/PHP-MySQL-Library/wiki/Builder%5CInsert)
@@ -18,4 +19,4 @@ Check our [demo folder](https://github.com/kodols/PHP-MySQL-Library/tree/master/
 * `\Kodols\MySQL\Builder\Delete` extends `\Kodols\MySQL\Builder` 
 * `\Kodols\MySQL\Builder\Ignore` extends `\Kodols\MySQL\Builder\Insert`
 * `\Kodols\MySQL\Builder\Replace` extends `\Kodols\MySQL\Builder\Insert`
-* `\Kodols\MySQL\Server` using traits `\Kodols\MySQL\Native` and `\Kodols\MySQL\Helpers`
+* `\Kodols\MySQL\Server` using traits `\Kodols\MySQL\Native`, `\Kodols\MySQL\Helpers` and `\Kodols\MySQL\Report`
